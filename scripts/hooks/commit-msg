@@ -1,0 +1,3 @@
+#!/bin/sh
+# Blocks the commit-msg step if personal data is found. Turn the hooks on once with: git config core.hooksPath scripts/hooks
+exec node "$(git rev-parse --show-toplevel)/scripts/check-personal-data.mjs" --message "$1"

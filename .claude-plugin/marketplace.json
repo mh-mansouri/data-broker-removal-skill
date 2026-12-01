@@ -1,0 +1,15 @@
+{
+  "name": "privacy-skills",
+  "owner": {
+    "name": "data-broker-removal-skill contributors"
+  },
+  "description": "Skills that help people protect their own personal data.",
+  "plugins": [
+    {
+      "name": "data-broker-removal",
+      "source": "./plugins/data-broker-removal",
+      "description": "Find your own listings on data broker and people-search sites and ask for them to be removed, using the rules where you live.",
+      "category": "privacy"
+    }
+  ]
+}

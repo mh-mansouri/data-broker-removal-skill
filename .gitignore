@@ -1,0 +1,19 @@
+# Personal data: never commit
+private/
+CLAUDE.local.md
+*.local.md
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+
+# Build output (packaged skill zips)
+*.zip
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
+__pycache__/

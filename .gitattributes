@@ -1,0 +1,2 @@
+# Hooks must keep Unix line endings to run on Windows
+* text=auto eol=lf
