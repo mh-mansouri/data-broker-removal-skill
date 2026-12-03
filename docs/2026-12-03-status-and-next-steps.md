@@ -58,10 +58,15 @@ Built in a local clone of the fork, branch `feature/data-broker-removal`, one co
 | Sections and evals | Anti-Patterns, Proactive Triggers, Output Artifacts, Cross-References, Related Skills; 3 eval cases |
 | Their checks | Structure 100/100, scripts 2/2 pass, security audit PASS (0 critical, 0 high). Quality score 56.4: their scorer wants frontmatter fields that CONVENTIONS.md forbids; `gdpr-dsgvo-expert` scores 54. |
 
+Pushed with the owner's OK and opened as alirezarezvani/claude-skills#1202 (2026-12-03).
+
+Also opened: karanb192/awesome-claude-skills#905, which fixes the 17 dead links that fail the link check on every PR there, #901 included.
+
 ## Next steps
 
-1. With the owner's OK: push the branch to the fork and open the PR to `dev`, linking issue #1197.
-2. If the maintainer answers the two questions differently, adjust the port before or in the PR.
+1. Watch #1202 for review comments and answer them (ask the owner before replying).
+2. If the maintainer answers the two questions differently, adjust the port in the PR.
+3. When #905 is merged, check that #901 passes its link check.
 2. Optional: re-run behaviour tests on the 9b22545 text changes.
 3. Optional: replace the claude.ai upload with a zip built from the current `main`, since `SKILL.md` changed.
 
