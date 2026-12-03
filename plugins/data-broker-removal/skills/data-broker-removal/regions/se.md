@@ -4,7 +4,7 @@ Reviewed: 2026-11-30. General information, not legal advice. Read [eu.md](eu.md)
 
 ## What's realistic
 
-- Ask for deletion first. If refused, hide the listing with BankID, and complain to IMY, the Swedish data protection agency.
+- Ask every site for deletion (GDPR Art. 17). Hiding the listing with BankID is quicker and can be done while you wait, but it isn't deletion. If deletion is refused, complain to IMY, the Swedish data protection agency.
 - Deletion isn't guaranteed. Many of these sites have a publishing certificate (utgivningsbevis), which gives them constitutional protection similar to newspapers.
 - The law is moving. Check the news before you state what the sites must do.
 
@@ -32,8 +32,9 @@ BankID is always used by the user, on their own device. Signing in with BankID s
 
 | Site | How it works | How it checks identity | Removal link | Last checked |
 |---|---|---|---|---|
-| Ratsit | The page says you sign in to remove yourself ("ta bort dig") | BankID | https://www.ratsit.se/redigera/dolj | 2026-11-30 |
+| Ratsit | Sign in with BankID to remove yourself. Can take up to 24 hours. The page warns that companies, such as delivery and credit-check firms, then can't look you up. | BankID | https://www.ratsit.se/tabort | 2026-12-03 |
 | Hitta | Search for your listing and click "Ta bort" | Not stated | https://www.hitta.se/kontakta-oss/ta-bort-kontaktsida | 2026-11-30 |
+| Birthday.se | Email the site. It says it then deletes your data from its public search and its own systems. It publishes under a publishing certificate. | Not stated | Email info@birthday.se, as its page https://www.birthday.se/personuppgifter says | 2026-12-03 |
 | Merinfo | Removal page. Reported to hide rather than delete [likely]. | BankID [likely] | https://www.merinfo.se/ta-bort-mina-uppgifter | 2026-12-01 |
 | MrKoll | Choose full deletion if offered [likely]. MrKoll told SVT that contacting them is enough. | BankID [likely] | https://mrkoll.se/om/ta-bort | 2026-12-01 |
 | Eniro | Update page | BankID [likely] | https://uppdatera.eniro.se/person | 2026-12-01 |

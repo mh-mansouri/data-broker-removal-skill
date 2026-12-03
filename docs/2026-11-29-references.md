@@ -31,7 +31,8 @@ First collected on 2026-11-28 and 2026-11-29. Checked again on 2026-11-30 (M1.1)
 | IMY: "reviews of search services are finished", what private people can do | https://www.imy.se/privatperson/dataskydd/imys-granskningar-av-soktjanster-ar-avslutade/ |
 | SVT, 7 Sep 2026: MrKoll says contacting them is enough to have verdicts deleted | https://www.svt.se/kultur/beskedet-nu-far-alla-ta-bort-sina-domar-fran-mr-koll |
 | SVT, 20 Nov 2024: inquiry proposes limits for search services, law change 2027 at the earliest | https://www.svt.se/kultur/nu-foreslas-hur-soktjansterna-begransas |
-| Ratsit: own removal page | https://www.ratsit.se/redigera/dolj |
+| Ratsit: own removal page. 2026-12-03: the old address (/redigera/dolj) redirects here. | https://www.ratsit.se/tabort |
+| Birthday.se: how to have your data deleted (by email), and its publishing certificate | https://www.birthday.se/personuppgifter |
 | Hitta: own removal page | https://www.hitta.se/kontakta-oss/ta-bort-kontaktsida |
 | Merinfo: own removal page (loads, content not readable by the checker) | https://www.merinfo.se/ta-bort-mina-uppgifter |
 | MrKoll: own removal page (blocks the checker) | https://mrkoll.se/om/ta-bort |
@@ -215,3 +216,12 @@ The maintainer opened the 15 links from the M1.3 list by hand in a normal browse
 | UKPhonebook, 1stdirectory home page, ICO complaint page | Opens |
 | MrKoll, Merinfo, Eniro | Opens |
 | USPhoneBook, FamilyTreeNow | Blocked: "Sorry, you have been blocked" (Cloudflare). Probably because the visitor was outside the US [likely]. Links removed from the skill, site names kept. |
+
+## Verification log, 2026-12-03
+
+Both found during a test run of the skill, then read on the live pages.
+
+| Fact | Status | Source |
+|---|---|---|
+| Ratsit's removal page moved to /tabort, and the old address redirects there. The user signs in with BankID. It can take up to 24 hours. | OK | https://www.ratsit.se/tabort |
+| Birthday.se deletes data from its public search and its own systems after an email to info@birthday.se. It publishes under YGL with a publishing certificate. | OK | https://www.birthday.se/personuppgifter |

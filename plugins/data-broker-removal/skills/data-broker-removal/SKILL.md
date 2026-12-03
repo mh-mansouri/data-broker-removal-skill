@@ -78,6 +78,7 @@ Don't ask for ID numbers, birth dates, passwords or a full address. If the user 
 **Where to keep it.** Ask before saving anything.
 
 - In a code folder, save only to a path that git ignores. Check with `git check-ignore <path>`. If it isn't ignored, don't save there. Never add or change an ignore rule to get around this (`.gitignore`, `.git/info/exclude` or any other file). Give the report in the chat, say why, and ask for another place.
+- Browser tools can save a copy of every page they open, for example in `.playwright-mcp/`. These copies show details unmasked. Before you open a page, find out where your tool saves them. In a git folder, that path must already be ignored. If it isn't, tell the user and wait.
 - Outside git, save to a folder the user picks.
 - With no file access, keep the report in the chat.
 - Never put personal details in `CLAUDE.md`, in memory, in a commit, or in an issue.
@@ -118,7 +119,7 @@ Sort by how much the listing exposes, then by effort. Put one parent-company req
 
 - what you couldn't check, and why,
 - which public record the data seems to come from, if you can tell,
-- what you suggest doing first.
+- what you suggest doing first. Follow the region file's "What's realistic" section and keep all its steps: if it says to ask for deletion, include the deletion request, even when hiding is quicker.
 
 Then ask: **"Which sites, if any, do you want to send a request to? We take them one at a time."** Stop here in report-only mode.
 
@@ -162,4 +163,4 @@ Start at the top. Move down only when the site refuses.
 1. Offer the breach check. The user looks up their own email on Have I Been Pwned and changes reused passwords. Never ask for a password.
 2. Go through [checklists/final-tips.md](checklists/final-tips.md).
 3. For each new source, offer an issue from [templates/new-source-issue.md](templates/new-source-issue.md). It holds the site's name, its removal page, region and identity check. It never holds the listing link, because that often contains a name. Show it. Post it only after a yes.
-4. List every file you saved, with its path.
+4. List every file you saved, with its path, including page copies your browser tool saved. Offer to delete those copies.

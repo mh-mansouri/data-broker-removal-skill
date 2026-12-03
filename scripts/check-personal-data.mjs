@@ -83,7 +83,7 @@ const PATTERNS = [
   ['secret key', /-----BEGIN [A-Z ]*PRIVATE KEY-----|\bgh[pousr]_[A-Za-z0-9]{20,}|\bgithub_pat_[A-Za-z0-9_]{20,}|\bsk-[A-Za-z0-9_-]{20,}|\bAKIA[0-9A-Z]{16}\b/g, () => true],
 ];
 
-const FORBIDDEN = /^private\/|(?:^|\/)\.env(?:\.|$)|\.local\.md$|(?:^|\/)settings\.local\.json$/i;
+const FORBIDDEN = /^private\/|(?:^|\/)\.playwright-mcp\/|(?:^|\/)\.env(?:\.|$)|\.local\.md$|(?:^|\/)settings\.local\.json$/i;
 const GENERIC = new Set(['user', 'admin', 'administrator', 'root', 'runner', 'home', 'localhost', 'ubuntu', 'vscode', 'node', 'codespace', 'desktop', 'laptop']);
 
 let allowedText = [];   // scripts/personal-data-allow.txt, tracked: public on purpose

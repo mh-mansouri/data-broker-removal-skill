@@ -3,6 +3,8 @@ private/
 CLAUDE.local.md
 *.local.md
 .claude/settings.local.json
+# Page copies saved by browser tools (they can show personal details)
+.playwright-mcp/
 
 # Secrets
 .env

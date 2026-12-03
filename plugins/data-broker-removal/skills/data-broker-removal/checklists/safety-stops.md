@@ -42,4 +42,5 @@ Read this before searching. At each stop: say why you stopped, say what the user
 | Stop when | Do this |
 |---|---|
 | You're about to save personal details | Ask where. In a git folder, use only a path that is already ignored. Don't add ignore rules yourself. |
+| Your browser tool saves copies of the pages it opens | Find out where before you open a page. In a git folder, the path must already be ignored. If it isn't, tell the user and wait. At the end, offer to delete the copies. |
 | You're about to post an issue or anything public | Check it holds no personal data and no listing link. Show it. Wait for a yes. |
