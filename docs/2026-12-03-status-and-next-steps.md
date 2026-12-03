@@ -26,7 +26,8 @@ These text changes haven't been through the M2 behaviour tests. The test harness
 | Where | What | Status on 2026-12-03 |
 |---|---|---|
 | karanb192/awesome-claude-skills, PR #901 | Adds the skill to the list | Open. Its link check fails for every recent PR, not just this one. A comment explaining that is posted. |
-| alirezarezvani/claude-skills, issue #1197 | Port the skill into that repo | The maintainer welcomes a PR to `dev` under `ra-qm-team/skills/data-broker-removal/`. Waiting for answers to two questions: `--json` or `--output json`, and where `authoring-notes.json` goes. |
+| alirezarezvani/claude-skills, issue #1197 | Port the skill into that repo | The maintainer welcomes a PR to `dev` under `ra-qm-team/skills/data-broker-removal/`. Our two questions are still unanswered, but the port no longer depends on them (see below). |
+| karanb192/awesome-claude-skills, PR #904 | Adds ai-project-architect (another project) | Open. Same repo-wide link-check failure: 17 dead links already in their list, ours returns 200. |
 
 ## What the claude-skills port needs
 
@@ -44,9 +45,23 @@ From that repo's `CONVENTIONS.md` (on `dev`, read 2026-12-03) and the maintainer
 | Pass their four checks: `skill_validator.py`, `quality_scorer.py`, `script_tester.py`, `skill_security_auditor.py --strict` | Not run yet |
 | PR to `dev`, rebased, no merge history | Ask before pushing or opening the PR |
 
+## The port is built (2026-12-03)
+
+Built in a local clone of the fork, branch `feature/data-broker-removal`, one commit on top of `dev` (6af9ea2). Not pushed.
+
+| Item | Result |
+|---|---|
+| Question 1 (`--json` or `--output json`) | Both work. Sibling ra-qm scripts use `--output text\|json`. |
+| Question 2 (`authoring-notes.json`) | Precedent: `marketing-skill/skills/aeo/.claude-plugin/authoring-notes.json`, so ours is at `ra-qm-team/skills/data-broker-removal/.claude-plugin/authoring-notes.json` |
+| Scripts | `request_letter.py` (GDPR and UK GDPR erasure in English or Swedish, ID pushback, CCPA opt-out and delete) and `followup_log.py` (deadlines and complaint route). Stdlib only, `--sample`, exit codes 0/1/2. |
+| Draft only | Form filling and sending removed. The safety stops say the user sends. |
+| Sections and evals | Anti-Patterns, Proactive Triggers, Output Artifacts, Cross-References, Related Skills; 3 eval cases |
+| Their checks | Structure 100/100, scripts 2/2 pass, security audit PASS (0 critical, 0 high). Quality score 56.4: their scorer wants frontmatter fields that CONVENTIONS.md forbids; `gdpr-dsgvo-expert` scores 54. |
+
 ## Next steps
 
-1. When issue #1197 is answered: plan the port as a table and wait for "go".
+1. With the owner's OK: push the branch to the fork and open the PR to `dev`, linking issue #1197.
+2. If the maintainer answers the two questions differently, adjust the port before or in the PR.
 2. Optional: re-run behaviour tests on the 9b22545 text changes.
 3. Optional: replace the claude.ai upload with a zip built from the current `main`, since `SKILL.md` changed.
 
