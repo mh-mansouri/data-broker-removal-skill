@@ -66,9 +66,9 @@ Pushed with the owner's OK and opened as alirezarezvani/claude-skills#1202 (2026
 |---|---|
 | alirezarezvani/claude-skills#1203 | Opened by the maintainer at 05:06. It cherry-picks our four commits (authorship kept) and adds a CHANGELOG entry. All CI checks pass. Not merged yet. |
 | Two bot reviews on #1203 | Nothing blocking. The maintainer's own commit fixed two points: non-object JSON rows and the UK caveat in the ID pushback letter. |
-| The other points | Fixed in commit c4119bc on our branch, which also carries their fix. It applies cleanly on top of #1203. Not pushed yet. |
+| The other points | Fixed in commit c4119bc on our branch, which also carries their fix. It applies cleanly on top of #1203. Pushed with the owner's OK on 2026-12-04. |
 | Legal citations | All re-checked against the official texts on 2026-12-04 and correct: Norway 16.09.2024, IMY 2025-10-29, Ireland 16 Dec 2020, 11 CCR 7021, 7022(f)(1), 7026(d), (f), (g) and 7060(b) to (e), DPA 2018 s. 164A, DUAA 2025 s. 76 |
-| Waiting on | The owner's OK to push c4119bc and post a comment on #1203 |
+| Comment on #1203 | Posted with the owner's OK on 2026-12-04: the citation table and the fix list (issuecomment-7404552346). Waiting for the maintainer to cherry-pick c4119bc and merge. |
 
 Also opened: karanb192/awesome-claude-skills#905, which fixes the 17 dead links that fail the link check on every PR there, #901 included.
 
