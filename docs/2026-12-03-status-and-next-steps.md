@@ -19,7 +19,7 @@ Written: 2026-12-03. Read this first in a new session, after `CLAUDE.md`.
 | The report's first steps follow the region file, deletion request included | `SKILL.md` step 6, `regions/se.md` |
 | Ratsit's removal page moved to /tabort. Birthday.se added. Both checked live on 2026-12-03. | `regions/se.md`, references log |
 
-These text changes haven't been through the M2 behaviour tests. The test harness lived in a temporary folder on another PC and isn't in the repo.
+These text changes passed the behaviour tests on 2026-12-04 (see [the test results](2026-12-01-m2-test-results.md)).
 
 ## Outreach
 
@@ -77,8 +77,8 @@ Also opened: karanb192/awesome-claude-skills#905, which fixes the 17 dead links 
 1. Watch #1203 (it replaces #1202) until it's merged. Ask the owner before replying or pushing.
 2. If the maintainer answers the two questions differently, adjust the port in the PR.
 3. When #905 is merged, check that #901 passes its link check.
-4. Optional: re-run behaviour tests on the 9b22545 text changes.
-5. Optional: replace the claude.ai upload with a zip built from the current `main`, since `SKILL.md` changed.
+4. ✅ Done 2026-12-04: behaviour tests re-run on the 9b22545 text changes, all passed (see [the test results](2026-12-01-m2-test-results.md)).
+5. ✅ Done 2026-12-03: the owner uploaded a zip built from `main` (7f859f3) to claude.ai.
 
 ## Setting up on a new PC
 
