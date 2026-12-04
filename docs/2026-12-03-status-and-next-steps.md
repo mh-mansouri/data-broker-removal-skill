@@ -60,15 +60,25 @@ Built in a local clone of the fork, branch `feature/data-broker-removal`, one co
 
 Pushed with the owner's OK and opened as alirezarezvani/claude-skills#1202 (2026-12-03).
 
+## The maintainer carried the port (2026-12-04)
+
+| Item | Status |
+|---|---|
+| alirezarezvani/claude-skills#1203 | Opened by the maintainer at 05:06. It cherry-picks our four commits (authorship kept) and adds a CHANGELOG entry. All CI checks pass. Not merged yet. |
+| Two bot reviews on #1203 | Nothing blocking. The maintainer's own commit fixed two points: non-object JSON rows and the UK caveat in the ID pushback letter. |
+| The other points | Fixed in commit c4119bc on our branch, which also carries their fix. It applies cleanly on top of #1203. Not pushed yet. |
+| Legal citations | All re-checked against the official texts on 2026-12-04 and correct: Norway 16.09.2024, IMY 2025-10-29, Ireland 16 Dec 2020, 11 CCR 7021, 7022(f)(1), 7026(d), (f), (g) and 7060(b) to (e), DPA 2018 s. 164A, DUAA 2025 s. 76 |
+| Waiting on | The owner's OK to push c4119bc and post a comment on #1203 |
+
 Also opened: karanb192/awesome-claude-skills#905, which fixes the 17 dead links that fail the link check on every PR there, #901 included.
 
 ## Next steps
 
-1. Watch #1202 for review comments and answer them (ask the owner before replying).
+1. Watch #1203 (it replaces #1202) until it's merged. Ask the owner before replying or pushing.
 2. If the maintainer answers the two questions differently, adjust the port in the PR.
 3. When #905 is merged, check that #901 passes its link check.
-2. Optional: re-run behaviour tests on the 9b22545 text changes.
-3. Optional: replace the claude.ai upload with a zip built from the current `main`, since `SKILL.md` changed.
+4. Optional: re-run behaviour tests on the 9b22545 text changes.
+5. Optional: replace the claude.ai upload with a zip built from the current `main`, since `SKILL.md` changed.
 
 ## Setting up on a new PC
 
