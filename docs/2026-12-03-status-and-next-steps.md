@@ -69,6 +69,8 @@ Pushed with the owner's OK and opened as alirezarezvani/claude-skills#1202 (2026
 | The other points | Fixed in commit c4119bc on our branch, which also carries their fix. It applies cleanly on top of #1203. Pushed with the owner's OK on 2026-12-04. |
 | Legal citations | All re-checked against the official texts on 2026-12-04 and correct: Norway 16.09.2024, IMY 2025-10-29, Ireland 16 Dec 2020, 11 CCR 7021, 7022(f)(1), 7026(d), (f), (g) and 7060(b) to (e), DPA 2018 s. 164A, DUAA 2025 s. 76 |
 | Comment on #1203 | Posted with the owner's OK on 2026-12-04: the citation table and the fix list (issuecomment-7404552346). Waiting for the maintainer to cherry-pick c4119bc and merge. |
+| Cherry-pick (2026-12-05) | The maintainer cherry-picked c4119bc onto #1203 (now 9132704), authorship kept; all checks green. Waits on the merge decision. |
+| claude-review notes (2026-12-05) | SKILL.md 201 → 80 lines (Steps 6 to 8, anti-patterns and triggers moved to two new reference files), description one sentence shorter, skill listed in `ra-qm-team/CLAUDE.md`: commit 2cce445 on our branch. Pushed and comment posted with the owner's OK (issuecomment-7433951335). |
 
 Also opened: karanb192/awesome-claude-skills#905, which fixes the 17 dead links that fail the link check on every PR there, #901 included.
 
