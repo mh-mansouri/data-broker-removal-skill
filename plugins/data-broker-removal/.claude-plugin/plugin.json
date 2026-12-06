@@ -1,10 +1,13 @@
 {
   "name": "data-broker-removal",
+  "displayName": "Data Broker Removal",
   "version": "0.1.0",
   "description": "Find your own listings on data broker and people-search sites and ask for them to be removed, using the rules where you live (US with California, UK, EU, Sweden). Report only by default.",
   "author": {
     "name": "data-broker-removal-skill contributors"
   },
+  "homepage": "https://github.com/mh-mansouri/data-broker-removal-skill",
+  "repository": "https://github.com/mh-mansouri/data-broker-removal-skill",
   "license": "MIT",
   "keywords": ["privacy", "data-brokers", "people-search", "opt-out", "gdpr", "ccpa"]
 }

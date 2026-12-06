@@ -3,3 +3,4 @@
 mh-mansouri/data-broker-removal-skill
 info@birthday.se
 binary: docs/images/example-report.png
+binary: plugins/data-broker-removal/.claude-plugin/icon.png

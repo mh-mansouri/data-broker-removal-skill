@@ -58,7 +58,15 @@ claude plugin install data-broker-removal@privacy-skills
 
 To update later: `claude plugin update data-broker-removal@privacy-skills`, then run `/reload-plugins` in Claude Code.
 
-### 2. By copying the skill folder
+### 2. With the skills CLI (Claude Code, Codex, Cursor, Copilot and 70+ more)
+
+Needs Node.js 22.20 or later. See [skills](https://github.com/vercel-labs/skills).
+
+```
+npx skills add mh-mansouri/data-broker-removal-skill
+```
+
+### 3. By copying the skill folder
 
 macOS or Linux:
 
@@ -78,7 +86,7 @@ Copy-Item -Recurse data-broker-removal-skill\plugins\data-broker-removal\skills\
 
 To use it in one project only, copy the folder to `.claude/skills/` in that project instead. Then start a new Claude Code session.
 
-### 3. As a zip upload to claude.ai
+### 4. As a zip upload to claude.ai
 
 1. Download or clone this repo.
 2. Zip the skill folder, so the zip holds `data-broker-removal/SKILL.md` (the folder at the top, not loose files):
@@ -126,7 +134,7 @@ A browser tool is optional. With one, the skill can fill in forms after your yes
 ```
 .claude-plugin/marketplace.json        the marketplace (name: privacy-skills)
 plugins/data-broker-removal/
-  .claude-plugin/plugin.json
+  .claude-plugin/plugin.json, icon.png  plugin details and its icon
   skills/data-broker-removal/
     SKILL.md                           the skill
     regions/                           us.md, uk.md, eu.md, se.md
