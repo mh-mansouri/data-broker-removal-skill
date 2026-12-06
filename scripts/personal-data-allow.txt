@@ -2,3 +2,4 @@
 # One entry per line. "binary: path" allows one binary file that was checked by hand.
 mh-mansouri/data-broker-removal-skill
 info@birthday.se
+binary: docs/images/example-report.png

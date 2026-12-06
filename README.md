@@ -2,6 +2,8 @@
 
 A Claude skill that helps you find your own personal data on data broker and people-search sites, and ask for it to be removed, using the rules where you live.
 
+![Example removal report for a fictional person in California: sites, what each shows, removal links, identity checks and effort](docs/images/example-report.png)
+
 Version 0.1.0, draft. **This is not legal advice.**
 
 ## What it does
