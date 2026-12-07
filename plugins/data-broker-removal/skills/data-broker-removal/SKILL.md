@@ -1,6 +1,6 @@
 ---
 name: data-broker-removal
-description: Find where your own personal data is listed on data broker and people-search sites, and ask for it to be removed, using the rules where you live (US with California, UK, EU, Sweden). Use when the user wants to find, hide, opt out of or delete their own listings, asks how to get their name, address or phone number off sites like Spokeo, 192.com, Ratsit or MrKoll, or a site asks them for ID. Not for looking up other people. Report only by default: nothing is sent without a yes per site.
+description: "Find where your own personal data is listed on data broker and people-search sites, and ask for it to be removed, using the rules where you live (US with California, UK, EU, Sweden). Use when the user wants to find, hide, opt out of or delete their own listings, asks how to get their name, address or phone number off sites like Spokeo, 192.com, Ratsit or MrKoll, or a site asks them for ID. Not for looking up other people. Report only by default: nothing is sent without a yes per site."
 license: MIT
 compatibility: Needs web search for the report. A browser tool is optional. Without one, the skill gives the user links, steps and ready-to-send letters.
 metadata:

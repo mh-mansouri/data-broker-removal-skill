@@ -15,6 +15,10 @@ Version 0.1.0, draft. **This is not legal advice.**
 5. Writes removal letters that cite the local law: GDPR (English and Swedish), UK GDPR, and the California privacy law (CCPA).
 6. If you ask it to, sends requests one site at a time, with your yes for each one, and keeps a log of when to check again.
 
+## Where your data goes
+
+The details you give it go to your agent's web search, to the data broker and people-search sites listed in `regions/` (their search pages, and their removal forms only after your yes for that site), and to your AI provider as part of the conversation. Reports stay on your computer. See [PRIVACY.md](PRIVACY.md).
+
 ## What it will not do
 
 | Rule | Why |

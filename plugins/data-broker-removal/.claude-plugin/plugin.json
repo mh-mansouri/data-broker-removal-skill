@@ -8,6 +8,9 @@
   },
   "homepage": "https://github.com/mh-mansouri/data-broker-removal-skill",
   "repository": "https://github.com/mh-mansouri/data-broker-removal-skill",
+  "documentationUrl": "https://github.com/mh-mansouri/data-broker-removal-skill#readme",
+  "supportUrl": "https://github.com/mh-mansouri/data-broker-removal-skill/issues",
+  "privacyPolicyUrl": "https://github.com/mh-mansouri/data-broker-removal-skill/blob/main/PRIVACY.md",
   "license": "MIT",
   "keywords": ["privacy", "data-brokers", "people-search", "opt-out", "gdpr", "ccpa"]
 }
