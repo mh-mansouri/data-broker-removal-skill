@@ -1,7 +1,7 @@
 {
   "name": "data-broker-removal",
   "displayName": "Data Broker Removal",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Find your own listings on data broker and people-search sites and ask for them to be removed, using the rules where you live (US with California, UK, EU, Sweden). Report only by default.",
   "author": {
     "name": "data-broker-removal-skill contributors"

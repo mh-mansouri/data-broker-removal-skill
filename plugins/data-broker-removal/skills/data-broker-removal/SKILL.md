@@ -4,7 +4,7 @@ description: "Find where your own personal data is listed on data broker and peo
 license: MIT
 compatibility: Needs web search for the report. A browser tool is optional. Without one, the skill gives the user links, steps and ready-to-send letters.
 metadata:
-  version: "0.1.1"
+  version: "0.1.2"
   status: "draft"
 ---
 
